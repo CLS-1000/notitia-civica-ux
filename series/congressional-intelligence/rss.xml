@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Congressional Intelligence · Notitia Civica</title>
+    <link>https://cls-1000.github.io/notitia-civica-ux/series/congressional-intelligence/</link>
+    <atom:link href="https://cls-1000.github.io/notitia-civica-ux/series/congressional-intelligence/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Reporting on Congress from its own record: bills, votes, hearings, the Federal Register and cost estimates. Congressional Intelligence is nonpartisan and evidence-first: it tracks what members and committees did, cites the primary document for each step, and treats both parties by the same standard.</description>
+    <language>en-us</language>
+
+  </channel>
+</rss>

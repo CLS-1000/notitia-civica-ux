@@ -1,0 +1,78 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Notitia Civica",
+  "home_page_url": "https://cls-1000.github.io/notitia-civica-ux/",
+  "feed_url": "https://cls-1000.github.io/notitia-civica-ux/feed.json",
+  "description": "Signed public-interest reporting. Civic knowledge, posted in public.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "Notitia Civica"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/recorded-bering-strait-transits-fall-to-three-in-a-week-belo-a7092c0c/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/recorded-bering-strait-transits-fall-to-three-in-a-week-belo-a7092c0c/",
+      "title": "Recorded Bering Strait transits fall to three in a week, below the prior 30-day pace",
+      "summary": "A daily chokepoint dataset shows 3 transits from Nov. 16 to Nov. 22, 2026, against 51 in the 30 days before; the data do not say why.",
+      "content_text": "A daily chokepoint dataset shows 3 transits from Nov. 16 to Nov. 22, 2026, against 51 in the 30 days before; the data do not say why.",
+      "date_published": "2026-11-27T03:13:52.761531-08:00",
+      "authors": [
+        {
+          "name": "matthew lakamp"
+        }
+      ],
+      "tags": [],
+      "_notitia": {
+        "editorial_proof_sha256": "7da4d4af031df8bb16567475a8ee6e50bf4fa0cae2ec3401dae7c89424d3b70c",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    },
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/brownsville-border-crossing-sees-estimated-wait-times-of-up-26451c50/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/brownsville-border-crossing-sees-estimated-wait-times-of-up-26451c50/",
+      "title": "Brownsville Border Crossing Sees Estimated Wait Times of Up to 80 Minutes for Passenger Vehicles",
+      "summary": "A U.S. Customs and Border Protection feed posted a 75-minute gap between passenger and commercial vehicle wait times at the Veterans International crossing in Brownsville on Nov. 11, 2026.",
+      "content_text": "A U.S. Customs and Border Protection feed posted a 75-minute gap between passenger and commercial vehicle wait times at the Veterans International crossing in Brownsville on Nov. 11, 2026.",
+      "date_published": "2026-11-12T00:02:33.173876-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "Civic Intelligence",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "84cc0bd8c08c6cb07608c5a6530a0a9af651676e62b869ac241a900ed450e92d",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    },
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/snohomish-county-democratic-party-committee-reports-300-cash-c9a2dc65/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/snohomish-county-democratic-party-committee-reports-300-cash-c9a2dc65/",
+      "title": "Snohomish County Democratic Party committee reports $300 cash contribution from Washington organization",
+      "summary": "A Washington Public Disclosure Commission record lists one cash receipt for the 2026 election year.",
+      "content_text": "A Washington Public Disclosure Commission record lists one cash receipt for the 2026 election year.",
+      "date_published": "2026-11-11T18:31:45.891681-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "Financial",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "d13fb0fd3eb273b1137bc985bc5ab6add8dbed2e41decab77abe1d8ea7f800df",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    }
+  ]
+}

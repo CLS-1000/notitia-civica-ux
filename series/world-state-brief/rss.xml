@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>World State Brief · Notitia Civica</title>
+    <link>https://cls-1000.github.io/notitia-civica-ux/series/world-state-brief/</link>
+    <atom:link href="https://cls-1000.github.io/notitia-civica-ux/series/world-state-brief/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Geopolitical and strategic-risk reporting on what moved in the world and why it matters to the public here. The World State Brief is nonpartisan and evidence-first: it reports what primary documents, official statements and on-the-record sources establish, separates that from analysis, and says plainly how confident each judgement is.</description>
+    <language>en-us</language>
+
+  </channel>
+</rss>

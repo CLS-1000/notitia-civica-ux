@@ -1,0 +1,14 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Congressional Intelligence · Notitia Civica",
+  "home_page_url": "https://cls-1000.github.io/notitia-civica-ux/series/congressional-intelligence/",
+  "feed_url": "https://cls-1000.github.io/notitia-civica-ux/series/congressional-intelligence/feed.json",
+  "description": "Reporting on Congress from its own record: bills, votes, hearings, the Federal Register and cost estimates. Congressional Intelligence is nonpartisan and evidence-first: it tracks what members and committees did, cites the primary document for each step, and treats both parties by the same standard.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "Notitia Civica"
+    }
+  ],
+  "items": []
+}

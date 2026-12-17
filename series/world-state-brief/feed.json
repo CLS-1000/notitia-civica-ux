@@ -1,0 +1,14 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "World State Brief · Notitia Civica",
+  "home_page_url": "https://cls-1000.github.io/notitia-civica-ux/series/world-state-brief/",
+  "feed_url": "https://cls-1000.github.io/notitia-civica-ux/series/world-state-brief/feed.json",
+  "description": "Geopolitical and strategic-risk reporting on what moved in the world and why it matters to the public here. The World State Brief is nonpartisan and evidence-first: it reports what primary documents, official statements and on-the-record sources establish, separates that from analysis, and says plainly how confident each judgement is.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "Notitia Civica"
+    }
+  ],
+  "items": []
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Notitia Civica</title>
+    <link>https://cls-1000.github.io/notitia-civica-ux/</link>
+    <atom:link href="https://cls-1000.github.io/notitia-civica-ux/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Signed public-interest reporting. Civic knowledge, posted in public.</description>
+    <language>en-us</language>
+    <item>
+      <title>Recorded Bering Strait transits fall to three in a week, below the prior 30-day pace</title>
+      <link>https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/recorded-bering-strait-transits-fall-to-three-in-a-week-belo-a7092c0c/</link>
+      <guid isPermaLink="true">https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/recorded-bering-strait-transits-fall-to-three-in-a-week-belo-a7092c0c/</guid>
+      <pubDate>Fri, 27 Nov 2026 11:13:52 GMT</pubDate>
+      <description>A daily chokepoint dataset shows 3 transits from Nov. 16 to Nov. 22, 2026, against 51 in the 30 days before; the data do not say why.</description>
+    </item>
+    <item>
+      <title>Brownsville Border Crossing Sees Estimated Wait Times of Up to 80 Minutes for Passenger Vehicles</title>
+      <link>https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/brownsville-border-crossing-sees-estimated-wait-times-of-up-26451c50/</link>
+      <guid isPermaLink="true">https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/brownsville-border-crossing-sees-estimated-wait-times-of-up-26451c50/</guid>
+      <pubDate>Thu, 12 Nov 2026 08:02:33 GMT</pubDate>
+      <description>A U.S. Customs and Border Protection feed posted a 75-minute gap between passenger and commercial vehicle wait times at the Veterans International crossing in Brownsville on Nov. 11, 2026.</description>
+    </item>
+    <item>
+      <title>Snohomish County Democratic Party committee reports $300 cash contribution from Washington organization</title>
+      <link>https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/snohomish-county-democratic-party-committee-reports-300-cash-c9a2dc65/</link>
+      <guid isPermaLink="true">https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/snohomish-county-democratic-party-committee-reports-300-cash-c9a2dc65/</guid>
+      <pubDate>Thu, 12 Nov 2026 02:31:45 GMT</pubDate>
+      <description>A Washington Public Disclosure Commission record lists one cash receipt for the 2026 election year.</description>
+    </item>
+  </channel>
+</rss>
