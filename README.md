@@ -2,6 +2,10 @@
 
 # [Notitia Civica]^ux
 
+> **[Early Development]** This project is still being built and tested. Features,
+> results and documentation may change. Check anything important against the
+> original source before relying on it.
+
 Notitia Civica is a public-interest publication that turns public signals into newsworthy civic and geopolitical reporting.
 
 It publishes civic intelligence briefs, geopolitical analysis, narrative-operations reporting, story leads, signal maps, and research notes derived from public records, reporting, official statements, filings, disclosures, and structured open-source research workflows.
@@ -60,4 +64,4 @@ SPEC-1 supports source monitoring and signal organization. Editorial responsibil
 
 Notitia Civica — published by Matthew J. Lakamp.
 
-© Matthew J. Lakamp. All rights reserved. This is not open source. Issues and data corrections are welcome; outside pull requests are not accepted.
+© Matthew J. Lakamp. All rights reserved. This is not open source; see [`LICENSE`](LICENSE). Issues and data corrections are welcome; outside pull requests are not accepted.
