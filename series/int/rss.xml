@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>INT · Notitia Civica</title>
+    <link>https://cls-1000.github.io/notitia-civica-ux/series/int/</link>
+    <atom:link href="https://cls-1000.github.io/notitia-civica-ux/series/int/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Open-source intelligence reporting within Notitia Civica: findings assembled from public data, imagery and filings, with the method shown. INT is nonpartisan and evidence-first: it publishes only what public sources support, marks the confidence of every assessment, and never claims private or classified access.</description>
+    <language>en-us</language>
+
+  </channel>
+</rss>

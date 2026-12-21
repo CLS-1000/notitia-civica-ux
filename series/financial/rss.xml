@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Financial · Notitia Civica</title>
+    <link>https://cls-1000.github.io/notitia-civica-ux/series/financial/</link>
+    <atom:link href="https://cls-1000.github.io/notitia-civica-ux/series/financial/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Reporting on public money: campaign finance, contracts, grants and disclosures. Financial is nonpartisan and evidence-first: it reports amounts and parties exactly as filed, names institutions rather than private individuals, and states what a filing does not show.</description>
+    <language>en-us</language>
+    <item>
+      <title>Snohomish County Democratic Party committee reports $300 cash contribution from Washington organization</title>
+      <link>https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/snohomish-county-democratic-party-committee-reports-300-cash-c9a2dc65/</link>
+      <guid isPermaLink="true">https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/snohomish-county-democratic-party-committee-reports-300-cash-c9a2dc65/</guid>
+      <pubDate>Thu, 12 Nov 2026 02:31:45 GMT</pubDate>
+      <description>A Washington Public Disclosure Commission record lists one cash receipt for the 2026 election year.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,14 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Narrative Operations · Notitia Civica",
+  "home_page_url": "https://cls-1000.github.io/notitia-civica-ux/series/narrative-operations/",
+  "feed_url": "https://cls-1000.github.io/notitia-civica-ux/series/narrative-operations/feed.json",
+  "description": "Reporting on influence campaigns, coordinated messaging, manufactured consensus and information suppression, whoever runs them. Narrative Operations is nonpartisan and evidence-first: it documents observable behaviour from public records and archived material, and it does not infer intent from a pattern alone.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "Notitia Civica"
+    }
+  ],
+  "items": []
+}

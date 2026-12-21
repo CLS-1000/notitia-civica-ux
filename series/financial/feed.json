@@ -1,0 +1,37 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Financial · Notitia Civica",
+  "home_page_url": "https://cls-1000.github.io/notitia-civica-ux/series/financial/",
+  "feed_url": "https://cls-1000.github.io/notitia-civica-ux/series/financial/feed.json",
+  "description": "Reporting on public money: campaign finance, contracts, grants and disclosures. Financial is nonpartisan and evidence-first: it reports amounts and parties exactly as filed, names institutions rather than private individuals, and states what a filing does not show.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "Notitia Civica"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/snohomish-county-democratic-party-committee-reports-300-cash-c9a2dc65/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/snohomish-county-democratic-party-committee-reports-300-cash-c9a2dc65/",
+      "title": "Snohomish County Democratic Party committee reports $300 cash contribution from Washington organization",
+      "summary": "A Washington Public Disclosure Commission record lists one cash receipt for the 2026 election year.",
+      "content_text": "A Washington Public Disclosure Commission record lists one cash receipt for the 2026 election year.",
+      "date_published": "2026-11-11T18:31:45.891681-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "Financial",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "d13fb0fd3eb273b1137bc985bc5ab6add8dbed2e41decab77abe1d8ea7f800df",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    }
+  ]
+}

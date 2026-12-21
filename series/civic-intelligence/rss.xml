@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Civic Intelligence · Notitia Civica</title>
+    <link>https://cls-1000.github.io/notitia-civica-ux/series/civic-intelligence/</link>
+    <atom:link href="https://cls-1000.github.io/notitia-civica-ux/series/civic-intelligence/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Public-interest reporting on state and local institutions: legislatures, agencies, budgets, records and the data governments publish about themselves. Civic Intelligence is nonpartisan and evidence-first: every finding links to the official record it rests on, and any reader can rerun the check.</description>
+    <language>en-us</language>
+    <item>
+      <title>Brownsville Border Crossing Sees Estimated Wait Times of Up to 80 Minutes for Passenger Vehicles</title>
+      <link>https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/brownsville-border-crossing-sees-estimated-wait-times-of-up-26451c50/</link>
+      <guid isPermaLink="true">https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/brownsville-border-crossing-sees-estimated-wait-times-of-up-26451c50/</guid>
+      <pubDate>Thu, 12 Nov 2026 08:02:33 GMT</pubDate>
+      <description>A U.S. Customs and Border Protection feed posted a 75-minute gap between passenger and commercial vehicle wait times at the Veterans International crossing in Brownsville on Nov. 11, 2026.</description>
+    </item>
+  </channel>
+</rss>

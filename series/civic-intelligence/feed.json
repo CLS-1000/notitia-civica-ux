@@ -1,0 +1,37 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Civic Intelligence · Notitia Civica",
+  "home_page_url": "https://cls-1000.github.io/notitia-civica-ux/series/civic-intelligence/",
+  "feed_url": "https://cls-1000.github.io/notitia-civica-ux/series/civic-intelligence/feed.json",
+  "description": "Public-interest reporting on state and local institutions: legislatures, agencies, budgets, records and the data governments publish about themselves. Civic Intelligence is nonpartisan and evidence-first: every finding links to the official record it rests on, and any reader can rerun the check.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "Notitia Civica"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/brownsville-border-crossing-sees-estimated-wait-times-of-up-26451c50/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/brownsville-border-crossing-sees-estimated-wait-times-of-up-26451c50/",
+      "title": "Brownsville Border Crossing Sees Estimated Wait Times of Up to 80 Minutes for Passenger Vehicles",
+      "summary": "A U.S. Customs and Border Protection feed posted a 75-minute gap between passenger and commercial vehicle wait times at the Veterans International crossing in Brownsville on Nov. 11, 2026.",
+      "content_text": "A U.S. Customs and Border Protection feed posted a 75-minute gap between passenger and commercial vehicle wait times at the Veterans International crossing in Brownsville on Nov. 11, 2026.",
+      "date_published": "2026-11-12T00:02:33.173876-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "Civic Intelligence",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "84cc0bd8c08c6cb07608c5a6530a0a9af651676e62b869ac241a900ed450e92d",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    }
+  ]
+}
