@@ -12,6 +12,25 @@
   ],
   "items": [
     {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/bering-strait-daily-transits-average-0-4-in-week-to-nov-29-d-c3841ed1/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/bering-strait-daily-transits-average-0-4-in-week-to-nov-29-d-c3841ed1/",
+      "title": "Bering Strait daily transits average 0.4 in week to Nov. 29, down from 1.3 over prior 30 days",
+      "summary": "The dataset shows 3 transits in the latest seven days, the same total as the week before. It gives no cause for the decline and no information on what it might disrupt.",
+      "content_text": "The dataset shows 3 transits in the latest seven days, the same total as the week before. It gives no cause for the decline and no information on what it might disrupt.",
+      "date_published": "2026-12-21T17:28:19.167294-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [],
+      "_notitia": {
+        "editorial_proof_sha256": "4ed45a3ca436b9a37dd9178d44419305b866f69b972780bd7f60ce3ad74a5cf4",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    },
+    {
       "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/recorded-bering-strait-transits-fall-to-three-in-a-week-belo-a7092c0c/",
       "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/recorded-bering-strait-transits-fall-to-three-in-a-week-belo-a7092c0c/",
       "title": "Recorded Bering Strait transits fall to three in a week, below the prior 30-day pace",
