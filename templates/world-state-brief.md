@@ -1,50 +1,52 @@
-# World State Brief — [Title]
+# W O R L D   S T A T E   B R I E F
 
-**Column:** World State Brief  
-**Coverage Window:**  
-**Date:**  
-**Status:** Draft / Public OSINT  
-**Domains:**  
-**Issue:**  
-**Run ID:**  
+## GEOPOLITICAL INTELLIGENCE · DAILY ANALYSIS
+
+---
+
+**Date/Time (PT):** · **Active Domains:** · **Issue/Run ID:**
+
+---
 
 ## Executive Summary
 
-_2–3 sentences: what matters most this week and why._
+_One paragraph: the week's or day's entanglements across domains, and the 48-hour trigger windows the records give._
 
 ## Priority Developments
 
-### [Domain 1 — e.g., Eastern Europe]
+### [REGION / DOMAIN — e.g., KOREAN PENINSULA / MILITARY TECHNOLOGY]
 
 **[Headline finding]**
 
-_Body paragraph: sourced facts, pattern, significance._
+DOMAINS: [DOMAIN] · [DOMAIN]
 
-**Confidence:** High / Moderate / Directional  
-**Watch:** _What to monitor in the next 48–72 hours._
+_Signal attribution: source, confidence score as the record gives it, and the four gates it cleared (Credibility, Volume, Velocity, Novelty)._
 
----
+_2–3 paragraphs: the mechanism, the primary threat, secondary effects, and budget or policy implications. Sourced facts, proxy indicators and analytical judgments stay distinct._
 
-### [Domain 2]
-
-**[Headline finding]**
-
-_Body paragraph._
-
-**Confidence:**  
-**Watch:**
+```
+┌─ TRAJECTORY ASSESSMENT ────────────────────────────────────────────┐
+│ Next 48 hours: [acute triggers, countermoves]                      │
+│ 7-day outlook: [shifts; a probability only where data gives one]   │
+│ Impact radius: [operational, alliance or market zones affected]    │
+└────────────────────────────────────────────────────────────────────┘
+```
 
 ---
 
-## Strategic Assessment
+### [REGION / DOMAIN 2]
 
-_Synthesis: how the week's developments connect. Second-order consequences. What the pattern suggests about the next cycle._
+_Same blocks as above, including its trajectory box._
 
-## Watch List
+## Story Leads
 
-| Signal | Domain | Threshold Event | Confidence |
-|---|---|---|---|
-|  |  |  |  |
+**LEAD:** [Concise lead title]  
+**Signal:** [Source anchor]  
+**The Question:** [Core unanswered question]  
+**Who to Call / Request:** [Official contacts and FOIA targets]  
+**Window & Confidence:** [Timeframe and confidence]
+
+> _A prompt an analyst can paste into Claude to work this lead, using only the cited records._
 
 ## Source Register
 
