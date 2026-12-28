@@ -27,7 +27,7 @@ _2–3 paragraphs: the mechanism, the primary threat, secondary effects, and bud
 ```
 ┌─ TRAJECTORY ASSESSMENT ────────────────────────────────────────────┐
 │ Next 48 hours: [acute triggers, countermoves]                      │
-│ 7-day outlook: [shifts; a probability only where data gives one] │
+│ 7-day outlook: [shifts; a probability only where data gives one]   │
 │ Impact radius: [operational, alliance or market zones affected]    │
 └────────────────────────────────────────────────────────────────────┘
 ```
