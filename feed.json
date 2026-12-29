@@ -23,7 +23,10 @@
           "name": "Matthew James Lakamp"
         }
       ],
-      "tags": [],
+      "tags": [
+        "World State Brief",
+        "Developing Context"
+      ],
       "_notitia": {
         "editorial_proof_sha256": "4c67def7fc03d2c6606f431f4796bc5edef6c331348bbdf0841b13003be580e5",
         "sources": 10,
@@ -42,7 +45,10 @@
           "name": "Matthew James Lakamp"
         }
       ],
-      "tags": [],
+      "tags": [
+        "World State Brief",
+        "Developing Context"
+      ],
       "_notitia": {
         "editorial_proof_sha256": "b27f22bba65f1ff16bb2303437f49db5af48681a6db20b9b2c5a420e2ee7b5fc",
         "sources": 10,
@@ -61,7 +67,10 @@
           "name": "Matthew James Lakamp"
         }
       ],
-      "tags": [],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
       "_notitia": {
         "editorial_proof_sha256": "99dafa96652aa6025175e1cf1f0778fcd6df7a9c68fb93b609d75efcb7c53c05",
         "sources": 1,
@@ -80,7 +89,10 @@
           "name": "Matthew James Lakamp"
         }
       ],
-      "tags": [],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
       "_notitia": {
         "editorial_proof_sha256": "3eed8a58ec10f15738324bec809140f983e16bbeddf2f7cf48d0428e71407986",
         "sources": 1,
@@ -99,7 +111,10 @@
           "name": "Matthew James Lakamp"
         }
       ],
-      "tags": [],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
       "_notitia": {
         "editorial_proof_sha256": "a6f3178c0fbfb53068a0cc70313834267f3c1de76ec2c2bbe94d95b5fe47fbb9",
         "sources": 2,
@@ -118,7 +133,10 @@
           "name": "Matthew James Lakamp"
         }
       ],
-      "tags": [],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
       "_notitia": {
         "editorial_proof_sha256": "f64f31ad4fcbae874469f67a5ea75d6717a5990afa17745b79e1c8d29adef4fc",
         "sources": 1,

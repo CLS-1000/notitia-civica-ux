@@ -10,5 +10,138 @@
       "name": "Notitia Civica"
     }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/ten-triage-leads-span-fda-approvals-shipping-counts-a-river-a1f6249a/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/ten-triage-leads-span-fda-approvals-shipping-counts-a-river-a1f6249a/",
+      "title": "Ten triage leads span FDA approvals, shipping counts, a river gauge and Federal Register rules",
+      "summary": "The desk's World State Brief for the week ending December 15, 2026 draws on 10 leads across Civic, Economy, Health and Nature. Several records describe events from before the week.",
+      "content_text": "The desk's World State Brief for the week ending December 15, 2026 draws on 10 leads across Civic, Economy, Health and Nature. Several records describe events from before the week.",
+      "date_published": "2026-12-27T01:20:23.738081-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "World State Brief",
+        "Developing Context"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "4c67def7fc03d2c6606f431f4796bc5edef6c331348bbdf0841b13003be580e5",
+        "sources": 10,
+        "tier_1_primary": 10
+      }
+    },
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/weekly-triage-selects-10-unverified-leads-attached-records-d-b02fd1a3/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/weekly-triage-selects-10-unverified-leads-attached-records-d-b02fd1a3/",
+      "title": "Weekly Triage Selects 10 Unverified Leads; Attached Records Do Not Establish What Changed",
+      "summary": "The records supplied for the week ending December 21, 2026, contain FDA application numbers, two Oregon document excerpts and a Florida bill title. Other sources arrived with no record text.",
+      "content_text": "The records supplied for the week ending December 21, 2026, contain FDA application numbers, two Oregon document excerpts and a Florida bill title. Other sources arrived with no record text.",
+      "date_published": "2026-12-27T01:13:29.707814-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "World State Brief",
+        "Developing Context"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "b27f22bba65f1ff16bb2303437f49db5af48681a6db20b9b2c5a420e2ee7b5fc",
+        "sources": 10,
+        "tier_1_primary": 10
+      }
+    },
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/torres-strait-daily-transit-counts-averaged-6-6-over-the-wee-9312c97b/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/torres-strait-daily-transit-counts-averaged-6-6-over-the-wee-9312c97b/",
+      "title": "Torres Strait daily transit counts averaged 6.6 over the week to Dec. 20, down 26.7% from the prior 30 days",
+      "summary": "The dataset records the decline but contains nothing on its cause or on what it disrupted.",
+      "content_text": "The dataset records the decline but contains nothing on its cause or on what it disrupted.",
+      "date_published": "2026-12-26T12:09:18.199761-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "99dafa96652aa6025175e1cf1f0778fcd6df7a9c68fb93b609d75efcb7c53c05",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    },
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/mona-passage-daily-transit-counts-averaged-8-3-in-the-latest-a715596f/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/mona-passage-daily-transit-counts-averaged-8-3-in-the-latest-a715596f/",
+      "title": "Mona Passage daily transit counts averaged 8.3 in the latest seven days, down from 11.7 in the prior 30",
+      "summary": "A dataset record shows a 29.2% fall in mean daily counts through Dec. 20, 2026. The source does not say why, or what the drop affects.",
+      "content_text": "A dataset record shows a 29.2% fall in mean daily counts through Dec. 20, 2026. The source does not say why, or what the drop affects.",
+      "date_published": "2026-12-26T11:56:57.073938-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "3eed8a58ec10f15738324bec809140f983e16bbeddf2f7cf48d0428e71407986",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    },
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/dea-corrects-december-2-telemedicine-special-registration-fi-c8efc24d/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/dea-corrects-december-2-telemedicine-special-registration-fi-c8efc24d/",
+      "title": "DEA corrects December 2 telemedicine special registration final rule; rule effective January 1, 2027",
+      "summary": "A correction notice published December 28, 2026 fixes cross-references, a registration-number description and regulatory text in the DEA rule, and restates its effective and compliance dates.",
+      "content_text": "A correction notice published December 28, 2026 fixes cross-references, a registration-number description and regulatory text in the DEA rule, and restates its effective and compliance dates.",
+      "date_published": "2026-12-25T13:18:22.934327-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "a6f3178c0fbfb53068a0cc70313834267f3c1de76ec2c2bbe94d95b5fe47fbb9",
+        "sources": 2,
+        "tier_1_primary": 2
+      }
+    },
+    {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/bering-strait-daily-transit-counts-fell-to-0-1-a-day-in-the-1402b64a/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/bering-strait-daily-transit-counts-fell-to-0-1-a-day-in-the-1402b64a/",
+      "title": "Bering Strait daily transit counts fell to 0.1 a day in the latest seven days, from 0.7 in the prior 30",
+      "summary": "The dataset shows one recorded transit between Dec. 14 and Dec. 20, 2026. The counts are very small, and the source does not explain the drop or say what it disrupts.",
+      "content_text": "The dataset shows one recorded transit between Dec. 14 and Dec. 20, 2026. The counts are very small, and the source does not explain the drop or say what it disrupts.",
+      "date_published": "2026-12-25T13:08:29.660886-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "f64f31ad4fcbae874469f67a5ea75d6717a5990afa17745b79e1c8d29adef4fc",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    }
+  ]
 }
