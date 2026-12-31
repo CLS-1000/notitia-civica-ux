@@ -12,6 +12,28 @@
   ],
   "items": [
     {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/cuba-four-days/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/cuba-four-days/",
+      "title": "Trump cited proof of Cuban weapons four days after saying he did not know",
+      "summary": "The president said on December 24 that the U.S. did not know whether Cuba was making weapons. After bombing a Havana shipyard on December 28, he said it had proof about two months earlier. CNN now reports that a CIA assessment from those same two months found Cuba's homemade drones could not reach the continental U.S.",
+      "content_text": "The president said on December 24 that the U.S. did not know whether Cuba was making weapons. After bombing a Havana shipyard on December 28, he said it had proof about two months earlier. CNN now reports that a CIA assessment from those same two months found Cuba's homemade drones could not reach the continental U.S.",
+      "date_published": "2026-12-31T15:56:20.481106-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "World State Brief",
+        "Developing Context"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "57ba7423a25f5c6e1fabc7f350528dd5a6d96e96ba59b3a3a43e502254eae28e",
+        "sources": 25,
+        "tier_1_primary": 2
+      }
+    },
+    {
       "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/strait-of-hormuz-daily-transit-counts-average-2-4-over-lates-6b3a70df/",
       "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/strait-of-hormuz-daily-transit-counts-average-2-4-over-lates-6b3a70df/",
       "title": "Strait of Hormuz daily transit counts average 2.4 over latest seven days, down from 2.9 in prior 30",
