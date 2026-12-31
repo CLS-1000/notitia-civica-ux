@@ -12,6 +12,28 @@
   ],
   "items": [
     {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/strait-of-hormuz-daily-transit-counts-average-2-4-over-lates-6b3a70df/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/strait-of-hormuz-daily-transit-counts-average-2-4-over-lates-6b3a70df/",
+      "title": "Strait of Hormuz daily transit counts average 2.4 over latest seven days, down from 2.9 in prior 30",
+      "summary": "A dataset query shows a 17.2% decline in mean daily counts through 2026-12-27. The source does not say why, or what the drop would disrupt.",
+      "content_text": "A dataset query shows a 17.2% decline in mean daily counts through 2026-12-27. The source does not say why, or what the drop would disrupt.",
+      "date_published": "2026-12-31T15:54:59.658914-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [
+        "World State Brief",
+        "Breaking Signal"
+      ],
+      "_notitia": {
+        "editorial_proof_sha256": "27646ab67fb140cef359dc83345d3f7d4886ad0de216088fff71e43694d34a61",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    },
+    {
       "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/ten-triage-leads-span-fda-approvals-shipping-counts-a-river-a1f6249a/",
       "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/ten-triage-leads-span-fda-approvals-shipping-counts-a-river-a1f6249a/",
       "title": "Ten triage leads span FDA approvals, shipping counts, a river gauge and Federal Register rules",
