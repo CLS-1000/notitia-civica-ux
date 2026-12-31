@@ -12,6 +12,25 @@
   ],
   "items": [
     {
+      "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/oregon-dfr-health-insurance-regulation-page-lists-reporting-07703c9b/",
+      "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/oregon-dfr-health-insurance-regulation-page-lists-reporting-07703c9b/",
+      "title": "Oregon DFR health insurance regulation page lists reporting requirements for insurers",
+      "summary": "The sealed source is a general index page for health insurers; it does not mention a data broker registry.",
+      "content_text": "The sealed source is a general index page for health insurers; it does not mention a data broker registry.",
+      "date_published": "2026-12-31T15:55:21.059615-08:00",
+      "authors": [
+        {
+          "name": "Matthew James Lakamp"
+        }
+      ],
+      "tags": [],
+      "_notitia": {
+        "editorial_proof_sha256": "4a12f79dd83f0f5f745e99a2c725d51ce313c241cfe154a52b00c15b300a3fd8",
+        "sources": 1,
+        "tier_1_primary": 1
+      }
+    },
+    {
       "id": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/strait-of-hormuz-daily-transit-counts-average-2-4-over-lates-6b3a70df/",
       "url": "https://cls-1000.github.io/notitia-civica-ux/citizens-cognisance/strait-of-hormuz-daily-transit-counts-average-2-4-over-lates-6b3a70df/",
       "title": "Strait of Hormuz daily transit counts average 2.4 over latest seven days, down from 2.9 in prior 30",
