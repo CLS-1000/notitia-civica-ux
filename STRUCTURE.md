@@ -14,9 +14,6 @@ notitia-civica/
 │   ├── brief_index.jsonl           — Machine-readable index of all brief runs
 │   └── NOTITIA_CIVICA_INAUGURAL_ISSUE_001.md
 │
-├── explainers/             — Long-form pattern explainers (public-facing)
-│   └── 01-narrative-seeding.md
-│
 ├── methodology/            — Editorial standards and internal rules
 │   ├── confidence-language.md      — Numeric score → public language mapping
 │   ├── editorial-standard.md       — Core reporting standard
